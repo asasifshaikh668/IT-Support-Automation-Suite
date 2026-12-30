@@ -7,12 +7,11 @@ A PowerShell WinForms tool for Helpdesk, Desktop, and Technical Support Engineer
 
 
 ## ✨ Features
-- System diagnostics
-- Hardware health checks
-- Event log auditing
-- Network troubleshooting
-- User account management
-- Windows repair
+- **Diagnostics:** slowness troubleshooting, system health, uptime, pending reboot and CPU/memory peaks
+- **App repairs:** Teams cache, Outlook, browsers, sound/microphone and print spooler
+- **Endpoint and security:** Intune device manager, BitLocker status, Defender scan and logs, local admin status
+- **Maintenance:** temp file cleanup, Windows Update and disk space
+- **More tabs:** hardware health, network and logs
 
 ## 🚀 How to run
 1. Click **Code → Download ZIP** and extract it.
