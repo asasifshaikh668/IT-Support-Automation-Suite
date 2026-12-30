@@ -24,4 +24,4 @@ A PowerShell WinForms tool for Helpdesk, Desktop, and Technical Support Engineer
 Windows 10 or 11 with Windows PowerShell 5.1
 
 ## 👤 Author
-[Mohammed Asif Sardar Shaikh](https://www.linkedin.com/in/mohammed-asif-sardar-shaikh), Microsoft Certified Endpoint Administrator
+[Mohammed Asif Sardar Shaikh](https://www.linkedin.com/in/mohammed-asif-sardar-shaikh), Microsoft Certified Endpoint Administrator (MD-102)
